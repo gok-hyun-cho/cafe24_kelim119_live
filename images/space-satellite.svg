@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">우주환경 위성 배경</title>
+  <desc id="desc">AI, IoT, 게이트웨이 하드웨어 기반 스마트 안전 운영을 상징하는 우주와 위성 일러스트</desc>
+  <defs>
+    <linearGradient id="space" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#051022"/>
+      <stop offset="55%" stop-color="#0d2f57"/>
+      <stop offset="100%" stop-color="#1d5ea1"/>
+    </linearGradient>
+    <linearGradient id="earth" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#49a9ff"/>
+      <stop offset="100%" stop-color="#1060b5"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8dd2ff"/>
+      <stop offset="100%" stop-color="#2f90f6"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#9ad6ff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#9ad6ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#space)"/>
+  <circle cx="1040" cy="110" r="210" fill="url(#sunGlow)"/>
+
+  <circle cx="138" cy="110" r="2.8" fill="#ffffff"/>
+  <circle cx="228" cy="186" r="2" fill="#b8ddff"/>
+  <circle cx="402" cy="106" r="2.4" fill="#ffffff"/>
+  <circle cx="548" cy="170" r="2.1" fill="#b8ddff"/>
+  <circle cx="708" cy="94" r="2.5" fill="#ffffff"/>
+  <circle cx="868" cy="174" r="1.8" fill="#b8ddff"/>
+  <circle cx="1000" cy="232" r="2.2" fill="#ffffff"/>
+
+  <path d="M-80 782 C 220 560, 860 560, 1280 812 L 1280 880 L -80 880 Z" fill="url(#earth)" opacity="0.9"/>
+
+  <g transform="translate(670 210)">
+    <rect x="-54" y="-42" width="108" height="84" rx="14" fill="#ecf6ff" stroke="#9acbff" stroke-width="4"/>
+    <rect x="-180" y="-26" width="116" height="52" rx="8" fill="url(#panel)"/>
+    <rect x="64" y="-26" width="116" height="52" rx="8" fill="url(#panel)"/>
+    <circle cx="0" cy="0" r="14" fill="#2f90f6"/>
+    <path d="M0 40 L0 88" stroke="#b9dcff" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="0" cy="104" r="16" fill="#9ad2ff"/>
+  </g>
+
+  <g transform="translate(860 334)">
+    <path d="M0 0 C 66 -28, 130 -24, 190 20" fill="none" stroke="#7bc4ff" stroke-width="4" stroke-dasharray="8 10" opacity="0.85"/>
+    <path d="M-16 20 C 54 0, 120 16, 188 62" fill="none" stroke="#7bc4ff" stroke-width="4" stroke-dasharray="8 10" opacity="0.65"/>
+  </g>
+
+  <g transform="translate(320 392)">
+    <rect x="-118" y="-40" width="236" height="80" rx="20" fill="rgba(8,22,44,0.56)" stroke="rgba(141,208,255,0.5)"/>
+    <text x="0" y="-4" text-anchor="middle" fill="#d9efff" font-size="24" font-family="Segoe UI, Malgun Gothic, sans-serif">AI · IOT · GATEWAY</text>
+    <text x="0" y="26" text-anchor="middle" fill="#b6dfff" font-size="18" font-family="Segoe UI, Malgun Gothic, sans-serif">관리 현장 적용 중심</text>
+  </g>
+</svg>

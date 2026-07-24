@@ -1,0 +1,11 @@
+RewriteEngine On
+
+# Legacy Cafe24 theme URLs indexed by search engines.
+RewriteRule ^theme/.*/about[0-9]+\.php$ /company.php [R=301,L,NC]
+RewriteRule ^theme/.*/product[0-9]+\.php$ /services.php [R=301,L,NC]
+RewriteRule ^theme/.*/board[0-9]+\.php$ /contact.php [R=301,L,NC]
+RewriteRule ^theme/.*$ /index.php [R=301,L,NC]
+
+DirectoryIndex index.php index.html
+PHP_FLAG register_globals ON
+PHP_VALUE mysql.default_charset UTF8
